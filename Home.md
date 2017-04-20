@@ -1,4 +1,4 @@
-Welcome to the IMRepo wiki!
+# Welcome to the IMRepo wiki!
 
 This is an encyclopedia of common challenges with monitoring, evaluation, and learning (MEL) that nonprofits face. It includes several categories of MEL challenges, each its own GitHub project, with:
 * A summary of the category of challenges;
